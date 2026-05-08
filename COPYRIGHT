@@ -1,0 +1,8 @@
+Copyright (C) 2026 Nicolas Lermé
+
+This project is distributed under the GNU Lesser General Public License version 3 only.
+See LICENSE for the full license text.
+
+This project automatically clones and builds against BertoldVdb/WACResearch,
+which is distributed by its upstream author under the MIT license.
+WACResearch is not vendored in this repository.
